@@ -1,4 +1,4 @@
-# تحليل اتجاه رضا العملاء باستخدام تعلم الآلة
+# Customer Satisfaction Trend Analysis with Machine Learning
 
 ## Project Overview
 
