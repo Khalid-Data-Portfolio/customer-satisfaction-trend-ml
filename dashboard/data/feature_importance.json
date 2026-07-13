@@ -1,0 +1,77 @@
+[
+  {
+    "feature": "text__great",
+    "coefficient": 6.055067616025334,
+    "abs_coefficient": 6.055067616025334
+  },
+  {
+    "feature": "text__not",
+    "coefficient": -5.851279039687145,
+    "abs_coefficient": 5.851279039687145
+  },
+  {
+    "feature": "text__delicious",
+    "coefficient": 5.645358681208688,
+    "abs_coefficient": 5.645358681208688
+  },
+  {
+    "feature": "text__amazing",
+    "coefficient": 4.959044615230681,
+    "abs_coefficient": 4.959044615230681
+  },
+  {
+    "feature": "text__ok",
+    "coefficient": -4.360032088547767,
+    "abs_coefficient": 4.360032088547767
+  },
+  {
+    "feature": "text__awesome",
+    "coefficient": 4.213578031712171,
+    "abs_coefficient": 4.213578031712171
+  },
+  {
+    "feature": "text__excellent",
+    "coefficient": 3.8721024376672006,
+    "abs_coefficient": 3.8721024376672006
+  },
+  {
+    "feature": "text__no",
+    "coefficient": -3.6849464729437225,
+    "abs_coefficient": 3.6849464729437225
+  },
+  {
+    "feature": "text__love",
+    "coefficient": 3.6076848304627815,
+    "abs_coefficient": 3.6076848304627815
+  },
+  {
+    "feature": "text__best",
+    "coefficient": 3.365481149184079,
+    "abs_coefficient": 3.365481149184079
+  },
+  {
+    "feature": "text__bland",
+    "coefficient": -3.363704610606844,
+    "abs_coefficient": 3.363704610606844
+  },
+  {
+    "feature": "text__terrible",
+    "coefficient": -3.305128252717998,
+    "abs_coefficient": 3.305128252717998
+  },
+  {
+    "feature": "text__however",
+    "coefficient": -3.244697422592199,
+    "abs_coefficient": 3.244697422592199
+  },
+  {
+    "feature": "text__perfect",
+    "coefficient": 3.1425481204215537,
+    "abs_coefficient": 3.1425481204215537
+  },
+  {
+    "feature": "text__mediocre",
+    "coefficient": -3.086082751864394,
+    "abs_coefficient": 3.086082751864394
+  }
+]

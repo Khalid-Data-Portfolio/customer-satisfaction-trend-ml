@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Customer Satisfaction Trend Analysis | ML Dashboard</title>
+    <meta name="description" content="Interactive dashboard analyzing customer satisfaction trends from real Yelp restaurant reviews (2005-2018) and an ML model that predicts positive sentiment." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">
+          <h1>Customer Satisfaction Trend Analysis</h1>
+          <p>Interactive ML dashboard &middot; real Yelp restaurant reviews, 2005&ndash;2018</p>
+        </div>
+        <span class="live-pill"><span class="dot"></span> Live preview &middot; public dataset</span>
+      </header>
+
+      <section class="series-control" aria-label="Series toggle">
+        <span class="series-label">Time-series series:</span>
+        <div class="seg" role="group" aria-label="Series to display">
+          <button type="button" class="seg-btn is-active" data-series="avg_rating">Average rating</button>
+          <button type="button" class="seg-btn" data-series="positive_share">Positive-share %</button>
+          <button type="button" class="seg-btn" data-series="both">Both</button>
+        </div>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <article class="kpi-card">
+          <div class="label">Overall avg rating</div>
+          <div class="value" id="avgRatingKpi">—</div>
+          <div class="sub" id="avgRatingSub">mean across all 113 months</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">High-satisfaction share</div>
+          <div class="value" id="posShareKpi">—</div>
+          <div class="sub" id="posShareSub">mean positive-share across months</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Rating trend</div>
+          <div class="value" id="slopeKpi">—</div>
+          <div class="sub" id="slopeSub">monthly slope = +0.00211 / month</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Rating improvement</div>
+          <div class="value" id="improveKpi">—</div>
+          <div class="sub" id="improveSub">last 6 mo avg &minus; first 6 mo avg</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Reviews analyzed</div>
+          <div class="value" id="reviewsKpi">—</div>
+          <div class="sub" id="reviewsSub">total reviews, 113 months</div>
+        </article>
+        <article class="kpi-card">
+          <div class="label">Best model ROC-AUC</div>
+          <div class="value" id="rocKpi">—</div>
+          <div class="sub" id="rocSub">discrimination of positive sentiment</div>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel span-2">
+          <h2>Monthly satisfaction trend</h2>
+          <p class="hint">Average star rating and positive-share (%) per review month. Toggle the series above. Hover points for review counts and values.</p>
+          <svg id="chartTrend" class="chart tall"></svg>
+        </article>
+        <article class="panel span-2">
+          <h2>Top text signals (feature importance)</h2>
+          <p class="hint">Words with the largest absolute logistic-regression coefficients for predicting positive sentiment (top 15 of 25). Hover for the signed coefficient.</p>
+          <div id="impactList"></div>
+        </article>
+      </section>
+
+      <h2 class="section-title">Model performance</h2>
+      <article class="panel">
+        <p class="hint">Held-out metrics for the best sentiment-classification model (logistic regression on review text). ROC-AUC highlighted.</p>
+        <div id="modelTable"></div>
+      </article>
+
+      <footer class="footer">
+        Public dashboard &middot; built from real Yelp restaurant reviews (CC BY 4.0) &middot; no PII, no trained-model weights published.
+      </footer>
+    </div>
+
+    <div id="chartTooltip" class="chart-tooltip" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
